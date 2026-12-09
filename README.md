@@ -2,6 +2,7 @@
 
 # 📊 PRAN-RFL Group (Winner Style)
 ## Retail Sales & Operations Analysis
+![Analysis Dashboard](Analysis%20Dashbord.png)
 
 **Real-world Data Analyst assessment · Completed in ~9–10 hours under a tight deadline**
 
